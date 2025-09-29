@@ -14,8 +14,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: https://www.frontendmentor.io/solutions/intro-component-with-sign-up-form-j_8LMGDyX1
+- Live Site URL: https://vtejas025.github.io/Frontend-mentor-Intro-component-with-sign-up-form/
 
 ## Author
 
